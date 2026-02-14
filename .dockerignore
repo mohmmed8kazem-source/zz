@@ -1,0 +1,22 @@
+# Ignore dev and build artifacts in the Docker build context
+node_modules
+dist-ssr
+.vscode
+.idea
+.DS_Store
+*.log
+coverage
+vitest-*
+
+# Git and local files
+.git
+.gitignore
+.env.local
+.env.development
+.env.production
+.env.test
+
+# OS/editor junk
+*.swp
+*.swo
+*.swn
